@@ -13,6 +13,7 @@ I'm doing an **MS in Data Science at NUST, Islamabad**.
 
 - **LLMs & agents:** LangChain · OpenAI SDK / Agents SDK · Google Gemini API · CrewAI · Pinecone (RAG)
 - **ML & deep learning:** Scikit-learn · TensorFlow / Keras · XGBoost · Hugging Face Transformers · CNNs · LSTMs · time-series forecasting (SARIMA)
+- **Computer vision:** OpenCV · YOLOv8 (Ultralytics) · ONNX / ONNX Runtime
 - **Backend & data:** Python · FastAPI · Pandas · NumPy · Matplotlib
 - **Geospatial & cloud:** Google Earth Engine · Google Cloud Platform
 - **Tools:** Git · VS Code · Cursor · uv
@@ -24,6 +25,7 @@ I'm doing an **MS in Data Science at NUST, Islamabad**.
 | Project | What it is | Stack |
 |---|---|---|
 | [**RealEstate Buddy**](https://github.com/MuneebBaig71/realestate_agent) | LLM assistant that searches UK property platforms, keeps context across a conversation and drafts enquiry emails | FastAPI · OpenAI · React |
+| [**ML & DL Projects**](https://github.com/MuneebBaig71/ml-dl-projects) | Documented notebooks: YOLOv8 wildlife detector (test mAP@0.5 0.965) running on video with OpenCV and exported to ONNX, plus California Housing regression (R² 0.805) | YOLOv8 · OpenCV · ONNX · Scikit-learn · Keras |
 | [**Calibration Gates Abstention**](https://github.com/MuneebBaig71/calibration-gates-abstention) | Research code: does prompting an LLM to say "I don't know" reduce hallucination? Only when the model is already well calibrated | Python · OpenAI · Gemini · SimpleQA |
 | [**DiCo-NLI (SemEval)**](https://github.com/MuneebBaig71/DiCo-NLI_SemEval) | Group project for SemEval-2027 Task 2 (natural language inference): a DeBERTa-v3 ensemble reaching 0.939 weighted F1 on dev, with error analysis and a paper | Hugging Face Transformers · Scikit-learn |
 | [**MemoryBot**](https://github.com/MuneebBaig71/memorybot) | Personalised agent with persistent memory that answers questions about its user | CrewAI · Gemini |
