@@ -29,7 +29,7 @@ I'm doing an **MS in Data Science at NUST, Islamabad**.
 | [**MemoryBot**](https://github.com/MuneebBaig71/memorybot) | Personalised agent with persistent memory that answers questions about its user | CrewAI · Gemini |
 | [**AI Flight Booking Assistant**](https://github.com/MuneebBaig71/Airflow_Agent) | Hackathon agent that turns a plain-language request into the best matching flight, served as an API | OpenAI Agents SDK · Groq · FastAPI |
 | [**LLM Chatbot Experiments**](https://github.com/MuneebBaig71/Chatbot) | RAG document Q&A over PDFs, a tool-calling weather bot and a chatbot with memory | LangChain · Gemini · Pinecone |
-| [**Fake News Detection**](https://github.com/MuneebBaig71/Fake_News_Detection_ML) | Classical ML pipeline with feature engineering and a stacked ensemble | Scikit-learn |
+
 
 ---
 
